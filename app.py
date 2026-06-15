@@ -109,9 +109,9 @@ selected_model = models_dict[selected_model_name]
 
 # Info Akurasi Model
 accuracies = {
-    "Random Forest": "91.00%",
-    "KNN": "82.00%",
-    "SVM": "95.00%"
+    "Random Forest": "96.34%",
+    "KNN": "90.24%",
+    "SVM": "95.12%"
 }
 st.sidebar.markdown(f"**🎯 Akurasi Model:** `{accuracies[selected_model_name]}`")
 
